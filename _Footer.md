@@ -1,0 +1,1 @@
+[Join Pistachio Gaming Discord server!](https://discord.gg/6XbCyRF)
