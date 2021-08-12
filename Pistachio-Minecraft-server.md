@@ -79,9 +79,6 @@ Port: 19132
 - この火災には実はもうひとりの被害者がいる。TSUNEDAの小学三年生のリアル妹、honokayukaである。hokayukaはTSUNEDA NICE HOUSEの隣に自分の力で住居を構え、兄妹で仲睦まじく暮らしていたが、honokayukaの家までマグマに飲まれてしまった。daijindaijinの暴走はついに純粋な小学三年生にまで及んでしまったと限界集落住民は激しく落胆。
 チャットのログには  
 <a href="https://user-images.githubusercontent.com/4445606/129149956-5b2ecff5-dd51-43b4-9300-06bc22e95c79.jpg"><img src="https://user-images.githubusercontent.com/4445606/129149956-5b2ecff5-dd51-43b4-9300-06bc22e95c79.jpg" width="500px"></a>  
-
-<img src="https://user-images.githubusercontent.com/4445606/129149956-5b2ecff5-dd51-43b4-9300-06bc22e95c79.jpg" width="500px">  
-
 といういたましいメッセージが残されていたのだった。
 
 - とにかくすべて限界集落住民に平等に優しかったTSUNEDA。「ナイスポイント(NP)」という独自の空想通貨を発行し、限界集落の発展につながる行いをしたものにはナイスポイントを付与し、引き換えに物資を与えていた。ナイスポイント交換所が壊れてしまった今、限界集落ではナイスポイントの価値が暴落してしまった。
