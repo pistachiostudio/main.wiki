@@ -1,13 +1,13 @@
 ## 限界集落 on Minecraft
 ピスタチオゲーム部の自前マイクラサーバー「限界集落」へのご案内です。  
-どなたでもご自由に入っていただければとおもいます。
+どなたでもご自由に入って遊んでいただければとおもいます。
 
 プラグインが入っており、java版と統合版(BE) のクロスプレイが可能です。  
 PC、PS、Switch、スマホと隔たりなく遊ぶことができます。
 
 
 ## Java版の方へのお願い
-このサーバーは統合版(BE)の人もいますので、<u>個別のMODや拡張は使用しないでください。</u>
+このサーバーは統合版(BE)の人もいますので、<u>チートはもちろん、個別のMODや拡張は使用しないでください。</u>
 平等にみんなで遊びましょう！
 
 
@@ -17,14 +17,14 @@ Name: なんでもOK
 IP: 118.27.27.133  
 Port: 19132
 ```
-※Portの設定は統合版のみです。
+※Portの設定は統合版(BE)のみです。
 
 
 ## 導入済プラグイン
-- Spigot >> https://www.spigotmc.org/wiki/buildtools/  
-- GeyserMC >> https://geysermc.org/  
-- Floodgate >> https://github.com/GeyserMC/Floodgate/tree/master  
-- LWC Extended >> https://www.spigotmc.org/resources/lwc-extended.69551/  
+- Spigot >> https://www.spigotmc.org/wiki/buildtools/
+- GeyserMC >> https://geysermc.org/
+- Floodgate >> https://github.com/GeyserMC/Floodgate/tree/master
+- LWC Extended >> https://www.spigotmc.org/resources/lwc-extended.69551/
 
 ### LWC Extended
 このプラグインはチェスト、ドア、かまどなどを保護できるようにするプラグインです。  
@@ -34,20 +34,21 @@ Port: 19132
 (21/7/30 デフォルトの処理を Private から Public へ変更しました)
 
 ### 保護モードの種類
-- `Public` = 誰でも開けられるが、作成者以外は壊すことはできない。
-- `Private` = 作成者のみが開けたり壊したりできる。
-- `Lock(password)` = Passを設定し、正しいPassを入力したプレイヤーのみ開けたり壊したりできる。
-- `保護なし` = 保護一切なし。
+- `Public` >> 誰でも開けられるが、作成者以外は壊すことはできない。
+- `Private` >> 作成者のみが開けたり壊したりできる。
+- `Lock(password)` >> Passを設定し、正しいPassを入力したプレイヤーのみ開けたり壊したりできる。
+- `保護なし` >> 保護一切なし。
+
 保護モードを変更したい場合は `/cremove` を使って一旦保護を解除する必要があります。
 その後適用したい保護モードのコマンドを実行すればOKです。
 
 ### Useful commands
-- `/cremove` 保護を外す
-- `/cprivate` 自分だけが開けられるプライベートにする
-- `/cpublic` 誰でも開けられるが、破壊はされないようにする
-- `/cpassword hogehoge` Password `hogehoge` を設定する
-- `/cunlock hogehoge` パスワード保護されたオブジェクトにパスワード `hogehoge` の入力を試みる
-- `/cinfo` だれの所有物かを調べる
+- `/cremove` >> 保護を外す
+- `/cprivate` >> 自分だけが開けられるプライベートにする
+- `/cpublic` >> 誰でも開けられるが、破壊はされないようにする
+- `/cpassword hogehoge` >> Password `hogehoge` を設定する
+- `/cunlock hogehoge` >> パスワード保護されたオブジェクトにパスワード `hogehoge` の入力を試みる
+- `/cinfo` >> だれの所有物でどのような保護がかかっているかを調べる
 
 #### 注意
 チェストにホッパーなどをつけた場合、チェストがPublicの状態だとうまく作動しなことが確認されています。  
