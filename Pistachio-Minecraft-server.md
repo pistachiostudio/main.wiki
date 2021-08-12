@@ -131,8 +131,11 @@ Port: 19132
 - [ ] 初期リスでの サーバー説明
 - [ ] Discordでの現在オンラインのプレイヤー数表示 (参考: https://github.com/ZixeSea/ServerStats)
 - [x] サブドメインが可能か確認
-- [ ] tkm999からOP権限を剥奪
+- [x] ~~tkm999からOP権限を剥奪~~
+  - [x] 権限レベルを変更 4 -> 3
 - [ ] 全員寝なくても過半数が寝たら朝になるように設定変更
+
+spigot の設定 https://e-craft.io/bukkit/setting/spigot-yml/
 
 
 ## 利用上の注意
