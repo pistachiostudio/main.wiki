@@ -129,7 +129,7 @@ Port: 19132
 - [x] ドアやチェストの保護機能
 - [ ] 拠点の保護機能
 - [ ] 初期リスでの サーバー説明
-- [ ] Discordでの現在オンラインのプレイヤー数表示(参考: https://github.com/ZixeSea/ServerStats 
+- [ ] Discordでの現在オンラインのプレイヤー数表示 (参考: https://github.com/ZixeSea/ServerStats)
 - [x] サブドメインが可能か確認
 - [ ] tkm999からOP権限を剥奪
 - [ ] 全員寝なくても過半数が寝たら朝になるように設定変更
