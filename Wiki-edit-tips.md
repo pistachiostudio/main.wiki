@@ -2,7 +2,7 @@
 ## 少し楽に画像をアップロードする方法
 仕様上このwikiの編集画面から直接画像をgithubにアップロードしてURLを取得することができません。  
 
-[このリポジトリ](https://github.com/pistachiostudio/gaming)に入っている `README.md` を編集するが面に行くと、ここではドラッグ & ドロップでURLを取得することができます (何だこの仕様)
+[このリポジトリ](https://github.com/pistachiostudio/gaming)に入っている `README.md` を編集する画面に行くと、ここではドラッグ & ドロップでURLを取得することができます (何だこの仕様)
 
 ## 画像を埋め込む
 markdown標準の埋め込み方式 `![代替テキスト](画像URL)` には
