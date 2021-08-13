@@ -4,7 +4,7 @@
 Discordのコミュニティサーバー `ピスタチオゲーム部親睦会` のwikiです。  
 日々の出来事ややり取りを執拗にまとめていきます。
 
-[ピスタチオゲーム部について](https://github.com/pistachiostudio/gaming)
+[README.md about ピスタチオゲーム部](https://github.com/pistachiostudio/gaming)
 
 ```
 “If The Ossan Are United!”
