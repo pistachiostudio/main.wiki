@@ -32,6 +32,7 @@ Dynmap とは Minecraft のマップをweb上に表示するためのプラグ�
 - GeyserMC >> https://geysermc.org/
 - Floodgate >> https://github.com/GeyserMC/Floodgate/tree/master
 - LWC Extended >> https://www.spigotmc.org/resources/lwc-extended.69551/
+- Dynmap >> https://github.com/webbukkit/dynmap
 
 ### LWC Extended
 このプラグインはチェスト、ドア、かまどなどを保護できるようにするプラグインです。  
