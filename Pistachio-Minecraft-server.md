@@ -36,6 +36,10 @@ Dynmap とは Minecraft のマップをweb上に表示するためのプラグ�
 
 Dynmap を表示する >> http://118.27.27.133:8123/
 
+※ブラウザ右にカーソルを持っていくとメニューが出ます。  
+<a href="https://user-images.githubusercontent.com/4445606/129510965-c43ce3eb-3f29-418e-a50e-3a86a90d4bc3.png"><img src="https://user-images.githubusercontent.com/4445606/129510965-c43ce3eb-3f29-418e-a50e-3a86a90d4bc3.png" width="300px"></a>
+
+
 #### dynmap よく使うコマンド集
 - `/dynmap hide` >> 自分をマップ上から非表示にする
 - `/dynmap show` >> 自分をマップ上に表示する
