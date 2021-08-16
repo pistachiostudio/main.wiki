@@ -24,7 +24,9 @@ Dynmap とは Minecraft のマップをweb上に表示するためのプラグ�
 
 以下のリンクから Pistachio Minecraft server のマップをブラウザで確認することができます。
 
-[Dynmap を表示する](http://118.27.27.133:8123/)
+Dynmap を表示する
+
+http://118.27.27.133:8123/
 
 ### よく使うコマンド集
 - `/dynmap hide` >> 自分をマップ上から非表示にする
