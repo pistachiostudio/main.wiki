@@ -154,6 +154,7 @@ Dynmap を表示する >> http://118.27.27.133:8123/
 - [x] ~~tkm999からOP権限を剥奪~~
   - [x] 権限レベルを変更 4 -> 3
 - [ ] 全員寝なくても過半数が寝たら朝になるように設定変更
+- [ ] ログイン前のチャット表示 ChatReplay導入 (参考: https://seesaawiki.jp/perominecraft/d/ChatReplay)
 
 spigot の設定 https://e-craft.io/bukkit/setting/spigot-yml/
 
