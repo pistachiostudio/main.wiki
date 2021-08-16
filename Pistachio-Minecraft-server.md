@@ -62,7 +62,7 @@ Dynmap を表示する >> http://118.27.27.133:8123/
 
 #### よく使うLWC Extendedコマンド集
 - `/cremove` >> 保護を外す
-- `/cprivate` >> 自分だけが開けられるプライベートにする
+- `/cprivate` >> 自分だけが開けられる & 壊されないプライベート状態にする
 - `/cpublic` >> 誰でも開けられるが、破壊はされないようにする
 - `/cpassword hogehoge` >> Password `hogehoge` を設定する
 - `/cunlock hogehoge` >> パスワード保護されたオブジェクトにパスワード `hogehoge` の入力を試みる
