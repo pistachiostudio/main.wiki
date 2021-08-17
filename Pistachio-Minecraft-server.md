@@ -145,7 +145,7 @@ Dynmap を表示する >> https://mc.pistachiostudio.net/dynmap/
 
 
 ## TO DO(やるかはわからん)
-- [ ] dynmap の https 化
+- [x] dynmap の https 化
 - [x] サーバーアイコンの設定
 - [ ] サーバーの定期再起動設定
 - [ ] BE版のスキン適用
