@@ -31,7 +31,7 @@ Port: 19132
 
 
 ### Dynmap
-Dynmap とは Minecraft のマップをweb上に表示するためのプラグインです。  
+Dynmap は Minecraft のマップをweb上に表示するためのプラグインです。  
 以下のリンクから Pistachio Minecraft server のマップをブラウザで確認したりチャットを打つこともできます。
 
 Dynmap を表示する >> http://118.27.27.133:8123/
