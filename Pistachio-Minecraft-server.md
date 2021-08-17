@@ -5,7 +5,7 @@
 プラグインが入っており、java版と統合版(BE) のクロスプレイが可能です。  
 PC、PS、Switch、スマホと隔たりなく遊ぶことができます。
 
-web上で限界集落を見る >> http://118.27.27.133:8123/
+web上で限界集落を見る >> https://mc.pistachiostudio.net/dynmap/
 
 
 ## Java版の方へのお願い
@@ -34,7 +34,7 @@ Port: 19132
 Dynmap は Minecraft のマップをweb上に表示するためのプラグインです。  
 以下のリンクから Pistachio Minecraft server のマップをブラウザで確認したりチャットを打つこともできます。
 
-Dynmap を表示する >> http://118.27.27.133:8123/
+Dynmap を表示する >> https://mc.pistachiostudio.net/dynmap/
 
 ※ブラウザ右にカーソルを持っていくとメニューが出ます。  
 <a href="https://user-images.githubusercontent.com/4445606/129510965-c43ce3eb-3f29-418e-a50e-3a86a90d4bc3.png"><img src="https://user-images.githubusercontent.com/4445606/129510965-c43ce3eb-3f29-418e-a50e-3a86a90d4bc3.png" width="300px"></a>
