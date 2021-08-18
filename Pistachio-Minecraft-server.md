@@ -44,6 +44,13 @@ Dynmap を表示する >> https://mc.pistachiostudio.net/dynmap/
 - `/dynmap hide` >> 自分をマップ上から非表示にする
 - `/dynmap show` >> 自分をマップ上に表示する
 
+#### embed
+Webページなどにこのマップを埋め込みたい場合は下記のコードを使用してください。
+```
+<iframe src="https://mc.pistachiostudio.net/dynmap/" width="100%" height="好きな高さ"><p>Your browser does not support iframes.</p></iframe>
+```
+widthとheightは好きな値(100%や500pxなど)に設定してください。
+
 ### LWC Extended
 このプラグインはチェスト、ドア、かまどなどを保護できるようにするプラグインです。  
 参考: https://minecraft.server-memo.net/lwc/#LWC-4
