@@ -4,7 +4,8 @@
 Discordのコミュニティサーバー `ピスタチオゲーム部親睦会` のwikiです。  
 日々の出来事ややり取りを執拗にまとめていきます。
 
-[README.md about ピスタチオゲーム部](https://github.com/pistachiostudio/gaming)
+- [README.md about ピスタチオゲーム部](https://github.com/pistachiostudio/gaming)
+- [マイクラサーバーについて](https://github.com/pistachiostudio/gaming/wiki/Pistachio-Minecraft-server)
 
 ```
 “If The Ossan Are United!”
