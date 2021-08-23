@@ -161,21 +161,26 @@ widthとheightは好きな値(100%や500pxなど)に設定してください。
 
 
 ## TO DO(やるかはわからん)
+#### High
+- [ ] 権限管理 (`/dmarker`など)
+- [ ] BE版のスキン適用
+#### Mid
+- [ ] ログイン前のチャット表示 ChatReplay導入 (参考: https://seesaawiki.jp/perominecraft/d/ChatReplay)
+- [ ] 初期リスでの サーバー説明
+- [ ] 再起動10分前くらいにチャットでアナウンスを表示「10分後サーバーが自動再起動されます」のような文言
+#### Low
+- [ ] 拠点の保護機能
+- [ ] Discordでの現在オンラインのプレイヤー数表示 (参考: https://github.com/ZixeSea/ServerStats)
+
+#### Done
 - [x] dynmap の https 化
 - [x] サーバーアイコンの設定
-- [x] サーバーの定期再起動設定: 毎朝8時
-  - [ ] 再起動10分前くらいにチャットでアナウンスを表示「10分後サーバーが自動再起動されます」のような文言
-- [ ] BE版のスキン適用
-- [ ] 権限管理 (`/dmarker`など)
-- [x] ドアやチェストの保護機能
-- [ ] 拠点の保護機能
-- [ ] 初期リスでの サーバー説明
-- [ ] Discordでの現在オンラインのプレイヤー数表示 (参考: https://github.com/ZixeSea/ServerStats)
 - [x] サブドメインが可能か確認
+- [x] サーバーの定期再起動設定: 毎朝8時
 - [x] ~~tkm999からOP権限を剥奪~~
   - [x] 権限レベルを変更 4 -> 3
+- [x] ドアやチェストの保護機能
 - [x] 全員寝なくても過半数が寝たら朝になるように設定変更
-- [ ] ログイン前のチャット表示 ChatReplay導入 (参考: https://seesaawiki.jp/perominecraft/d/ChatReplay)
 
 spigot の設定 https://e-craft.io/bukkit/setting/spigot-yml/
 
