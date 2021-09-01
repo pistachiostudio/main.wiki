@@ -1,4 +1,28 @@
-## マスト設定
+# mixampとdiscord
+
+mixampは2系統の内部アウトを作れます。  
+![mix](https://user-images.githubusercontent.com/4445606/131674659-7e48ffec-84ef-489b-bc2d-5f1bd08afe48.png)
+
+## discordの設定
+![image](https://user-images.githubusercontent.com/4445606/131674848-d2655754-6840-4b63-83c7-11ca3b6dd41a.png)  
+
+- 入力は自分のマイク
+- 出力をMixamp Pro **Voice**にする
+
+こうすることにより、ゲーム音、desktop音などはMixamp Pro **Game**、discordの味方の声はMixamp Pro **Voice**と系統を内部で分けることができる。
+
+# OBS
+Mixampによって内部の出力が2系統できるのでこんな感じ  
+![image](https://user-images.githubusercontent.com/4445606/131675338-a9c4f4d6-7c94-4d7d-8fa1-4e1a75999134.png)
+
+このおかげで
+- 自分の声
+- ゲーム音
+- discordの味方の声
+
+を別で調整できる
+
+## ここからOBSのおすすめ設定。マスト設定
 - OBSは必ず `管理者として実行` する。これをしないとカクつくケースかなりあり、マストです。
 
 ## 設定 > 出力
