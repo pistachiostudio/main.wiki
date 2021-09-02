@@ -1,6 +1,6 @@
 # Ducky Keyboardに乗り換える用のマニュアル
 Ducky Keyboardというとてもゲーミング用に魅力的なキーボードにこれから乗り換える方のために設定方法をメモっておきます。
-これまでJIS配列キーボードに慣れていた方は必見かとおもいます。
+これまでJIS配列キーボードに慣れていた方は必見かとおもいます！
 
 キーボードに関してはこちらより  
 https://www.fumo-shop.com/ducky-one-2-mini-rgb-60-version.html
