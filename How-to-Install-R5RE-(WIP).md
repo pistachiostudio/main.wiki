@@ -6,7 +6,7 @@
 下記3つのファイルをDL  
 https://drive.google.com/drive/folders/1-RCfs1pDUiRMqunb_DlAYOfuN8LFiDd-?usp=sharing  
 
-※3つをまとめてzipでDLしないこと！同時に3つ同時にDLしてもいいけど別々で。  
+※3つをまとめてzipでDLしないこと！同時に3つDLしてもいいけど別々で。  
 ※上記URLはミラーです。オリジナルはこちら（DLに1日以上かかります）  
 https://pastebin.com/nspy3RFG  
 
