@@ -15,6 +15,7 @@
 <a href="https://user-images.githubusercontent.com/4445606/132913031-4064ab28-1f52-4ab0-9d6d-d610437f0278.png"><img src="https://user-images.githubusercontent.com/4445606/132913031-4064ab28-1f52-4ab0-9d6d-d610437f0278.png" width="700px"></a>
 
 ### Icebox
+- イエローの間違い。近日修正
 <a href="https://user-images.githubusercontent.com/4445606/132913027-f57b7939-80d6-4744-b348-851a4b825b68.png"><img src="https://user-images.githubusercontent.com/4445606/132913027-f57b7939-80d6-4744-b348-851a4b825b68.png" width="700px"></a>
 
 ### Breeze
