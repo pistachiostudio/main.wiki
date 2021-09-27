@@ -1,1 +1,2 @@
-[Join Pistachio Gaming Discord server!](https://discord.gg/6XbCyRF)
+Join Pistachio Gaming Discord server!  
+https://discord.gg/pistachiogaming
