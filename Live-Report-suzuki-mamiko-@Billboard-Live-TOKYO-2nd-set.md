@@ -135,5 +135,5 @@ CIN（というか俺）の気持ちとしては、やはりこういう場所�
 
 最後にPistachio Studio 及び ピスタチオゲーム部で使っているDiscordサーバーを紹介します。  
 どなたでもご自由に出入りしてください。音楽、プログラム、テック、ゲームなど話題がたくさんあります。ここを通じてPistachio Studioは音楽をやっているだけでなく、  
-Pythonで動く自前のDiscord Botを作ったり、自前のマインクラフトサーバーを作ったり、動画編集ソフトの使い方のレクチャーしてもらったり、作曲やDAWについて議論したり、ウェブサービスについて話したり、クローズドなオンラインでいろんなことをしています。  
+[Pythonで動く自前のDiscord Bot](https://github.com/pistachiostudio/takohachi)を作ったり、[自前のマインクラフトサーバー](https://github.com/pistachiostudio/gaming/wiki/Pistachio-Minecraft-server)を作ったり、動画編集ソフトの使い方のレクチャーしてもらったり、作曲やDAWについて議論したり、ウェブサービスについて話したり、クローズドなオンラインでいろんなことをしています。  
 https://discord.gg/pistachiogaming
