@@ -26,12 +26,8 @@
 
 ### Breeze
 
-- underconstruction
-
 ![Breeze](https://github.com/pistachiostudio/valorant_map/blob/main/for_thumbs/breeze.png)
 
 ### Fracture
-
-- underconstruction
 
 ![Fracture](https://github.com/pistachiostudio/valorant_map/blob/main/for_thumbs/fracture.png)
