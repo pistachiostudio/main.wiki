@@ -23,3 +23,14 @@ chown minecraft:minecraft floodgate-spigot.jar
 ```
 
 2. MC server を再起動
+
+## dynmap
+
+1. 以下のサイトから最新版をダウンロード
+  - https://www.spigotmc.org/resources/dynmap%C2%AE.274/
+1. plugins フォルダに配置
+1. 所有者&グループ変更
+1. MC server 再起動
+
+
+
