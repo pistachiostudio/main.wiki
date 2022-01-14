@@ -1,5 +1,12 @@
 # MC server 開発メモ
 
+## 今後の展望
+
+下の管理手順を自動で実行できるようにする。
+
+- [ ] Shell script で自動化(最新へのアップデート)
+- [ ] CLIアプリケーションを作ってそれでアップデートできるようにする
+
 ## Plugin 管理
 
 参考：https://mcpoteton.com/mcplugin/geysermc#index_id6
