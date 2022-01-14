@@ -17,7 +17,7 @@ web上で限界集落を見る >> https://mc.pistachiostudio.net/dynmap/
 ```
 Version: 1.18
 Name: なんでもOK
-IP: 118.27.27.133
+サーバーアドレス: mc.pistachiostudio.net
 Port: 19132
 ```
 ※Portの設定は統合版(BE)のみです。  
