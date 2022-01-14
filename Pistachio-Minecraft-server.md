@@ -15,7 +15,7 @@ web上で限界集落を見る >> https://mc.pistachiostudio.net/dynmap/
 
 ## Server login info
 ```
-Version: 1.18
+Version: 1.18.1
 Name: なんでもOK
 サーバーアドレス: mc.pistachiostudio.net
 Port: 19132
