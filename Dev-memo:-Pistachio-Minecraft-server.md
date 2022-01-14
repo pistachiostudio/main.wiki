@@ -2,8 +2,6 @@
 
 ## Plugin 管理
 
-### GayserMC & floodgate
-
 参考：https://mcpoteton.com/mcplugin/geysermc#index_id6
 
 1. プラグインをダウンロード
