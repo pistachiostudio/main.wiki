@@ -26,6 +26,7 @@ Port: 19132
 - Floodgate >> https://github.com/GeyserMC/Floodgate/tree/master
 - LWC Extended >> https://www.spigotmc.org/resources/lwc-extended.69551/
 - Dynmap >> https://github.com/webbukkit/dynmap
+- Hidden Armor >> https://www.spigotmc.org/resources/hidden-armor.100374/
 
 
 ### Dynmap
@@ -74,6 +75,10 @@ Port: 19132
 チェストにホッパーなどをつけた場合、チェストがPublicの状態だとうまく作動しなことが確認されています。  
 手間ですがホッパーがつながっているチェストを `/cremove` して保護を解除してください。
 
+
+### Hidden Armor
+自分のアーマーを透明化(見えないように)できる。スキンを自慢しよう！
+コマンド`/togglearmor`でオン・オフ切り替え
 
 ***
 
