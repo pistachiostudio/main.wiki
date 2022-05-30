@@ -32,12 +32,12 @@
 
 ![スクリーンショット 2022-05-30 223218](https://user-images.githubusercontent.com/4445606/171003125-a0fd2a9a-c248-443e-beca-58f3f64f501a.png)
 
-## 有線接続の件
+## ネットは有線接続で！
 
 - インターネットは有線で接続しましょう。
 - 古い何かわからないようなLANケーブルを使用してる場合はCat6のものを買いましょう。
 
-## 省エネ設定の件
+## 省エネ設定を見直そう！
 
 - コントロールパネル > 電源オプション から 「高パフォーマンス」を選ぶ
 
@@ -60,6 +60,9 @@
     ![0000001](https://user-images.githubusercontent.com/4445606/171005005-50c865ca-8c00-4cdc-8575-c0fa825358e7.png)  
 
     ![0000002](https://user-images.githubusercontent.com/4445606/171005013-b8e4483f-9e4a-427c-a4c8-f2ea36f165bc.png)  
+
+## マウスのドライバを必ず入れよう！
+- 自分のマウスのドライバを必ずインストールし、DPIを確認してください。
 
 ## PCとMixampとDiscordのおすすめ設定
 - [こちら](https://github.com/pistachiostudio/gaming/wiki/Mixamp,-OBS-&-Discord-recommend-settings-&-tips-%5BWIP%5D)を参考にしてください
