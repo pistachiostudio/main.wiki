@@ -1,4 +1,4 @@
-# [WIP]ゲーミングPCを購入したら必ずやること
+# ゲーミングPCを購入したら必ずやること
 
 ※WIPです。スクショなども追加し、むっさいい感じにします。  
 とにかくこれを読め。
@@ -7,7 +7,7 @@
 - ケーブルはDisplay Portを使用する(HDMIは使用しない)
 - モニタはこっち側のグラボとつなぐ。
 
-![sk_gallery_crazyraccoon04](https://user-images.githubusercontent.com/4445606/171000104-ba7ec836-8c94-484f-9f70-ab3e8661dd27.png)
+![sk_gallery_crazyraccoon04](https://user-images.githubusercontent.com/4445606/171007127-98b5c6b4-54bd-44f0-b683-ead34eca883e.png)
 
 ## コンセントはタコ足配線しない
 - なるべく壁に直差し奨励。
@@ -51,17 +51,19 @@
 
 - 同じくNVIDIAコントロールパネル > 3D 設定の管理で
   - テクスチャフィルタリングクオリティ → ハイパフォーマンス
+  - 優先的に使用するリフレッシュレート → アプリケーションによるコントロール
   - 垂直同期 → オフ
   - 最大フレームレート → オフ
-  - 異方性フィルタリング → オフ
+  - 異方性フィルタリング → アプリケーションによるコントロール
   - 電源管理モード → パフォーマンス最大化を優先
   - その他は下記を参考に
 
     ![0000001](https://user-images.githubusercontent.com/4445606/171005005-50c865ca-8c00-4cdc-8575-c0fa825358e7.png)  
 
-    ![0000002](https://user-images.githubusercontent.com/4445606/171005013-b8e4483f-9e4a-427c-a4c8-f2ea36f165bc.png)  
+    ![0000002](https://user-images.githubusercontent.com/4445606/171006406-da8f77e4-ddc0-4fab-98bc-f4c8eb0f3894.png)
 
-## マウスのドライバを必ず入れよう！
+
+## マウスやキーボードのドライバを必ず入れよう！
 - 自分のマウスのドライバを必ずインストールし、DPIを確認してください。
 
 ## PCとMixampとDiscordのおすすめ設定
