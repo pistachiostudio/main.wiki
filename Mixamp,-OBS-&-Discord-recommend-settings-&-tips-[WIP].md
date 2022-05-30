@@ -1,6 +1,6 @@
 # mixampとdiscord
 
-mixampは2系統の内部アウトを作れます。  
+mixampはこのように2系統の内部アウトを作れます。  
 ![mix](https://user-images.githubusercontent.com/4445606/131674659-7e48ffec-84ef-489b-bc2d-5f1bd08afe48.png)
 
 ## discordの設定
