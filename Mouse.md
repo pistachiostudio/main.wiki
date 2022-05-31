@@ -15,7 +15,10 @@
 ロジの安マウスが結構ありかもしれなくて、小さくてサイドが下に行くにつれて内側によっているから親指小指がおきやすかった、重さもミドル級ぐらいでぜんぜん気にならなかった、そう考えると[G303シュラウドモデル](https://gaming.logicool.co.jp/ja-jp/products/gaming-mice/g303-shroud-wireless-mouse.910-006110.html)は結構神かもしれないから触りたい
 
 ### [RAZER OROCHI V2](https://www2.razer.com/jp-jp/gaming-mice/razer-orochi-v2)
-触った中で一番コンパクトだった、多分俺はちっさいマウスがすきなのかもしれない、60グラムでWirelessは良い線いってるとおもいます。[XTRFY M4](https://www.xtrfy.jp/index.php?m4-wireless) [Xlite V2](https://pulsargg.jp/products/xlite-v2-wireless-gaming-mouse)にかなり形は似ていて左右非対称度が結構強い、やはりこの形は好みがわかれるのかもしれないし合っているのかが触っているとわからなくなるｗ難しい
+触った中で一番コンパクトだった、多分俺はちっさいマウスがすきなのかもしれない、60グラムでWirelessは良い線いってるとおもいます。
+
+### [XTRFY M4](https://www.xtrfy.jp/index.php?m4-wireless)
+[Xlite V2](https://pulsargg.jp/products/xlite-v2-wireless-gaming-mouse)にかなり形は似ていて左右非対称度が結構強い、やはりこの形は好みがわかれるのかもしれないし合っているのかが触っているとわからなくなるｗ難しい
 
 ### [XTRFY MZ1](https://www.xtrfy.jp/index.php?mz1)
 これは触った瞬間キもっ！と声が出てしまった、ケツがないように感じて力がはいらないお辞儀のように前下がりの傾斜もいみわからんスケルトン仕様はかっこいい
