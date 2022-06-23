@@ -21,14 +21,14 @@ Port: 19132
 
 - [takumi](https://blog.tsurutatakumi.info/categories/%E6%97%A5%E5%A0%B1/)
 
+## TODO
+
+https://github.com/pistachiostudio/genkai-mc-server#todo
+
 ## Special thanks
 
 - [fukakoro](https://mobile.twitter.com/fukakoro) (PC一式)
 - 茂林 (メモリ)
-
-## TODO
-
-https://github.com/pistachiostudio/genkai-mc-server#todo
 
 ***
 
