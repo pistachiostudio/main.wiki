@@ -1,32 +1,46 @@
-## Server News!
-- 2022/5/4 マップをリセットしました。シーズン2が始まりました。
-
 ## 限界集落 on Minecraft
 
 ピスタチオゲーム部の自前マイクラサーバー「限界集落」へのご案内です。  
 どなたでもご自由に入って遊んでいただければとおもいます。  
 Java & BEどちらでも入れます。
 
+## Server News!
+
+- 2022/06/24 サーバーオンプレ化とアドレス変更
+- 2022/05/04 マップをリセット。シーズン2スタート。
+
 ## Server login info
 ```
-Version: 1.18.2
-サーバーアドレス: 118.27.33.228
+Version: 1.19
+サーバーアドレス: 60.108.164.138
 Port: 19132
 ```
-※PortはBEのみで必要です。  
-※日本時間の毎朝8時にサーバーを再起動しています。10分程度で再度接続できるようになります。
+※PortはBEのみで必要です。
 
+## Develop & maintenance
+
+- [takumi](https://blog.tsurutatakumi.info/categories/%E6%97%A5%E5%A0%B1/)
+
+## Special thanks
+
+- [fukakoro](https://mobile.twitter.com/fukakoro) (PC一式)
+- 茂林 (メモリ)
+
+## TODO
+
+https://github.com/pistachiostudio/genkai-mc-server#todo
 
 ***
 
 
 ## 導入済プラグイン
+
 - Spigot >> https://www.spigotmc.org/wiki/buildtools/
 - GeyserMC >> https://geysermc.org/
 - Floodgate >> https://github.com/GeyserMC/Floodgate/tree/master
 - LWC Extended >> https://www.spigotmc.org/resources/lwc-extended.69551/
-- Dynmap >> https://github.com/webbukkit/dynmap
-- Hidden Armor >> https://www.spigotmc.org/resources/hidden-armor.100374/
+- ~~Dynmap >> https://github.com/webbukkit/dynmap~~
+- ~~Hidden Armor >> https://www.spigotmc.org/resources/hidden-armor.100374/~~
 
 
 ### Dynmap
@@ -43,11 +57,13 @@ Port: 19132
 
 
 #### ~~dynmap よく使うコマンド集~~
+
 - ~~`/dynmap hide` >> 自分をマップ上から非表示にする~~
 - ~~`/dynmap show` >> 自分をマップ上に表示する~~
 
 
 ### LWC Extended
+
 このプラグインはチェスト、ドア、かまどなどを保護できるようにするプラグインです。  
 参考: https://minecraft.server-memo.net/lwc/#LWC-4
 
@@ -55,6 +71,7 @@ Port: 19132
 (21/7/30 デフォルトの処理を Private から Public へ変更しました)
 
 #### 保護モードの種類
+
 - `Public` >> 誰でも開けられるが、作成者以外は壊すことはできない。
 - `Private` >> 作成者のみが開けたり壊したりできる。
 - `Lock(password)` >> Passを設定し、正しいPassを入力したプレイヤーのみ開けることができる。<u>※ただし壊すことができるのは作成者のみ。</u>
@@ -64,6 +81,7 @@ Port: 19132
 その後適用したい保護モードのコマンドを実行すればOKです。
 
 #### よく使うLWC Extendedコマンド集
+
 - `/cremove` >> 保護を外す
 - `/cprivate` >> 自分だけが開けられる & 壊されないプライベート状態にする
 - `/cpublic` >> 誰でも開けられるが、破壊はされないようにする
@@ -72,11 +90,13 @@ Port: 19132
 - `/cinfo` >> だれの所有物でどのような保護がかかっているかを調べる
 
 #### ホッパーなどを使用する際の注意点
+
 チェストにホッパーなどをつけた場合、チェストがPublicの状態だとうまく作動しなことが確認されています。  
 手間ですがホッパーがつながっているチェストを `/cremove` して保護を解除してください。
 
 
-### Hidden Armor
+### Hidden Armor (現在停止中)
+
 自分のアーマーを透明化(見えないように)できる。スキンを自慢しよう！  
 コマンド`/togglearmor`でオン・オフ切り替え
 
@@ -84,43 +104,7 @@ Port: 19132
 
 
 ## 同時接続制限
-現状は20人で制限をかけておりますので、入れない場合は時間を置いてから再度試してみてください。  
-今後建築などが増えてきた場合、サーバーのスペック不足になる可能性があります。  
-重くなってきたらDiscordで報告いただけるとありがたいです## 同時接続制限
-現状は20人で制限をかけておりますので、入れない場合は時間を置いてから再度試してみてください。  
-今後建築などが増えてきた場合、サーバーのスペック不足になる可能性があります。  
-重くなってきたらDiscordで報告いただけるとありがたいです。  。  
-
-
-## 既知の問題
-- 動物やゾンビが一箇所に密集すると統合版(BE)から先に重くなり、プレイが厳しくなってくる。  
-　⇒節度を持ってお願いします。サーバーに影響が出てきたらすみませんが燃やします。
-
-
-## TO DO(やるかはわからん)
-#### High
-- [ ] 権限管理 (`/dmarker`など)
-- [ ] BE版のスキン適用
-#### Mid
-- [ ] ログイン前のチャット表示 ChatReplay導入 (参考: https://seesaawiki.jp/perominecraft/d/ChatReplay)
-- [ ] 初期リスでの サーバー説明
-- [ ] 再起動10分前くらいにチャットでアナウンスを表示「10分後サーバーが自動再起動されます」のような文言
-#### Low
-- [ ] 拠点の保護機能
-- [ ] Discordでの現在オンラインのプレイヤー数表示 (参考: https://github.com/ZixeSea/ServerStats)
-
-#### Done
-- [x] dynmap の https 化
-- [x] サーバーアイコンの設定
-- [x] サブドメインが可能か確認
-- [x] サーバーの定期再起動設定: 毎朝8時
-- [x] ~~tkm999からOP権限を剥奪~~
-  - [x] 権限レベルを変更 4 -> 3
-- [x] ドアやチェストの保護機能
-- [x] 全員寝なくても過半数が寝たら朝になるように設定変更
-
-spigot の設定 https://e-craft.io/bukkit/setting/spigot-yml/
-
+現状は20人で制限をかけておりますので、入れない場合は時間を置いてから再度試してみてください。
 
 ## 利用上の注意
 - 予告なしにワイプを行う可能性があります。
@@ -129,24 +113,27 @@ spigot の設定 https://e-craft.io/bukkit/setting/spigot-yml/
 - 無法地帯です。殺されてもイライラしないようにしましょう。
 - 全員が面白くなくなるようなめちゃくちゃな行為を行う方はBANする可能性があります。節度をもってお願いします。
 
-
 ***
 
-
 ## 限界集落 事件簿 & 活動日誌
+
 ### 21/7/27
+
 - 限界集落誕生。
 - Arimuri 農業と酪農に注力。鶏を増やしすぎてしまい早速サーバーに高負荷。
 
 ### 21/7/28
+
 - mitsushige 多摩市、及び聖蹟桜ヶ丘を制定。さらには多摩市役所も建立。
 
 ### 21/7/29
+
 - oimoya及びtkm999で天空都市「千葉県」を制定。芋の栽培などに注力。
 - mitsuhige、ベットを快く譲ってくれたolutaveに改めて感謝の意を表明する。
 - SUKEROKU_ 多摩市周辺に「鳥貴族調布店」を開店するも、大量の鶏を使用してしまいクレームに発展。自粛営業を強いられる。
 
 ### 21/7/30
+
 - 日中、daijindaijinなる好戦的プレイヤーが登場、mitsushigeが犠牲となる。血で血を洗う抗争に発展し、mitsushigeは市民に対して多摩市の治安低下を周知。
 - 聖蹟桜が丘はウォータスライダーとなってしまい、一時的に箕面市（スパワールド所在地）になる。
 - daijindaijinが多摩市役所の横に要塞の建築を始める。
@@ -154,6 +141,7 @@ spigot の設定 https://e-craft.io/bukkit/setting/spigot-yml/
 - daijindaijinがこわくてこわくて仕方がなくなったmitsushige、多摩市役所を捨てて行方をくらます。自分の座標は一切誰にも伝えず隠居生活へ。
 
 ### 21/7/31
+
 - 未明 mitsushigeというターゲットを見失ったdaijindaijin、中立を保っていたvowwowwowが住むアラバマ州を急襲。天空タワー「かりん塔」に繋がる水流エレベーターを破壊。しかし、vowwowwowと姉妹都市提携を結んでいた千葉県在住、千葉県警勤務のtkm999が報復、daijindaijinから武器を奪うことに成功。
 - 武器を奪われたdaijindaijinは腹いせに多摩市近郊の山からにマグマを投下、関係のないTSUNEDAの邸宅「TSUNEDA NICE HOUSE」がマグマの餌食に。
 - この火災には実はもうひとりの被害者がいる。TSUNEDAの小学三年生のリアル妹、honokayukaである。hokayukaはTSUNEDA NICE HOUSEの隣に自分の力で住居を構え、兄妹で仲睦まじく暮らしていたが、honokayukaの家までマグマに飲まれてしまった。daijindaijinの暴走はついに純粋な小学三年生にまで及んでしまったと限界集落住民は激しく落胆。
@@ -172,6 +160,7 @@ spigot の設定 https://e-craft.io/bukkit/setting/spigot-yml/
 - daijindaijin 2ndが限界集落の視察を完了。本腰を入れて暴れ始める。多摩市周辺はマグマの海に。大変なことになってしまった。
 
 ### 21/8/1
+
 - [discord](https://discord.gg/6XbCyRF)にてdaijindaijin 2ndはちょっとやりすぎではないかという議論がなされ、kick or notで議論されるがもうしばらく様子は見ることに。daijindaijin 2ndはおそらくこのやり取りをみており、急に息をひそめる。
 - mitsushige 「マダガスカル」を「北海道」に改名。
 - daijindaijinは安藤つ良しでは無いことが本人の証言で判明。IPの入力方法がわからず、限界集落へは一度も足を踏み入れたことがないとのこと。
@@ -183,26 +172,33 @@ spigot の設定 https://e-craft.io/bukkit/setting/spigot-yml/
 - 千葉県とアラバマ州を結ぶ高速道路の基礎が完成するが、作業中の死亡事故が多発する。
 
 ### 21/8/3
+
 - midorigumiの提案で北海道の地下をサーバーにいた数名で探索、廃坑や渓谷を見つけた。参加者からは「初めてまともにマルチプレイをした」など好評が寄せられた。共同での探索はサーバー内初の出来事である。
 - 同時接続が増えると重くなることに不満を持った数名(mitsushige, Arimuri, SUKEROKU_, tkm999)による突然の出資によってサーバースペックが向上。午前3時の出来事である。  
 <a href="https://user-images.githubusercontent.com/4445606/129151678-f8a95ebb-b3f2-4a86-83df-177567a00d63.png"><img src="https://user-images.githubusercontent.com/4445606/129151678-f8a95ebb-b3f2-4a86-83df-177567a00d63.png" width="300px"></a>  
 
 ### 21/8/5
+
 - 高速道路に感動したTSUNEDAが作者のtkm999にダイヤを5個贈呈する。TSUNEDAナイスポイント(NP)の復活である。
 
 ### 21/8/16
+
 - SUKEROKU 警察官になる。
 
 ### 21/8/20
+
 - 21/8/19にtsuyosi_ando、TSUNEDA、tkm999の三人でスライムチャンクと思われるチャンクを露天掘りするも1つ隣のチャンクがスライムチャンクであることが発覚。露天掘りのやり直しを余儀なくされる。
 
 
 ### 21/8/22
+
 - 万太郎ことqbler53chが長いゲーム人生で初めてマイクラをプレイ。病的とも言える几帳面さでブロック一つの乱れすら我慢できず一帯を視察&整備。15時間ノンストップでプレイ。
 
 ### 21/8/28
+
 - HOTEL YAZAWAをTAMA CITYに建設開始。株式会社多摩建設による施工。福利厚生充実。
 
 ### 22/5/4
+
 - マップをリセット。シーズン2がスタートした
 - 今回のシーズンでは自動化の作業が禁止されている。しかし中には違法で自動化を行うものも現れるかもしれない。いつの世だって、違法な行為は隠れて行われるものなのだ。
