@@ -14,7 +14,7 @@ Port: 19132
 
 ## Nintendo Switch
 
-Switchではデフォルトでは特集サーバーやRealmsサーバーにしか入ることができないようになっています。
+Switchはデフォルトでは特集サーバーやRealmsサーバーにしか入ることができないようになっています。
 
 [こちら](https://napoan.com/minecraft-switch-server-dns-change/)の方法でDNSを設定すれば入ることができます。
 
