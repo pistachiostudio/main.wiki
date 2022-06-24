@@ -2,7 +2,7 @@
 
 ピスタチオゲーム部の自前マイクラサーバー「限界集落」へのご案内です。  
 どなたでもご自由に入って遊んでいただければとおもいます。  
-Java & BEどちらでも入れます。
+Java & BE(統合版)どちらでも入れます。
 
 ## Server login info
 ```
@@ -11,6 +11,12 @@ Version: 1.19
 Port: 19132
 ```
 ※PortはBE(統合版)のみで必要です。
+
+## Nintendo Switch
+
+Switchではデフォルトでは特集サーバーやRealmsサーバーにしか入ることができないようになっています。
+
+[こちら](https://napoan.com/minecraft-switch-server-dns-change/)の方法でDNSを設定すれば入ることができます。
 
 ## Server News!
 
