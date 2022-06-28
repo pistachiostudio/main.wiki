@@ -101,7 +101,7 @@ https://github.com/pistachiostudio/genkai-mc-server#todo
 手間ですがホッパーがつながっているチェストを `/cremove` して保護を解除してください。
 
 
-### Hidden Armor (現在停止中)
+### Hidden Armor
 
 自分のアーマーを透明化(見えないように)できる。スキンを自慢しよう！  
 コマンド`/togglearmor`でオン・オフ切り替え
