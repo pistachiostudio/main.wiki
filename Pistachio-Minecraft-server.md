@@ -46,7 +46,7 @@ https://github.com/pistachiostudio/genkai-mc-server#todo
 - Floodgate >> https://github.com/GeyserMC/Floodgate/tree/master
 - LWC Extended >> https://www.spigotmc.org/resources/lwc-extended.69551/
 - ~~Dynmap >> https://github.com/webbukkit/dynmap~~
-- ~~Hidden Armor >> https://www.spigotmc.org/resources/hidden-armor.100374/~~
+- Hidden Armor >> https://www.spigotmc.org/resources/hidden-armor.100374/
 
 
 ### Dynmap
