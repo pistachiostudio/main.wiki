@@ -31,3 +31,7 @@
 ### Fracture
 
 ![Fracture](https://github.com/pistachiostudio/valorant_map/blob/main/for_thumbs/fracture.png)
+
+### Pearl
+
+![Pearl](https://github.com/pistachiostudio/valorant_map/blob/main/for_thumbs/pearl.png)
