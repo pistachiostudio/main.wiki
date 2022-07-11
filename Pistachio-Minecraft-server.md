@@ -4,6 +4,12 @@
 どなたでもご自由に入って遊んでいただければとおもいます。  
 Java & BE(統合版)どちらでも入れます。
 
+## ドキュメントの場所変更について
+
+サーバーについての基本情報などは今後は[こちら](https://github.com/pistachiostudio/genkai-mc-server)のリポジトリにて更新することにしました。
+
+要望などがあれば [Discord](https://discord.gg/pistachiogaming) or [GitHub Issue](https://github.com/pistachiostudio/genkai-mc-server/issues) に投稿してください！
+
 ## Server login info
 ```
 Version: 1.19
