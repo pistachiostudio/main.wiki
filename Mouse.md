@@ -48,3 +48,4 @@
 |[ARTISAN FX HIEN(L)](https://www.artisan-jp.com/fx-hien.html)|W:420xH:330|t3.0|3,850JPY|
 |[Mionix Alioth(L)](https://mionix.jp/products/alioth?variant=40823170990268)|W:460xH:400|t3.0|2,750JPY|
 |[XTRFY GP4](https://www.xtrfy.jp/index.php?gp4-street-blue-large)|W:460xH:400|t4.0|5,005JPY|
+
