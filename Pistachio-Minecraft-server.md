@@ -12,7 +12,7 @@ Java & BE(統合版)どちらでも入れます。
 
 ## Server login info
 ```
-Version: 1.19
+Version: 1.19.1
 サーバーアドレス: 60.108.164.138
 Port: 19132
 ```
