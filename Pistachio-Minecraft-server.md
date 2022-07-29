@@ -52,27 +52,25 @@ https://github.com/pistachiostudio/genkai-mc-server#todo
 - GeyserMC >> https://geysermc.org/
 - Floodgate >> https://github.com/GeyserMC/Floodgate/tree/master
 - LWC Extended >> https://www.spigotmc.org/resources/lwc-extended.69551/
-- ~~Dynmap >> https://github.com/webbukkit/dynmap~~
+- Dynmap >> https://github.com/webbukkit/dynmap
 - Hidden Armor >> https://www.spigotmc.org/resources/hidden-armor.100374/
 
 
 ### Dynmap
 
-**※サーバー負荷の関係からdynmapは現在停止中。**
+Dynmap は Minecraft のマップをweb上に表示するためのプラグインです。   
+以下のリンクから Pistachio Minecraft server のマップをブラウザで確認したりチャットを打つこともできます。
 
-~~Dynmap は Minecraft のマップをweb上に表示するためのプラグインです。   
-以下のリンクから Pistachio Minecraft server のマップをブラウザで確認したりチャットを打つこともできます。~~
+[https://mc.pistachiostudio.net/](https://mc.pistachiostudio.net/)
 
-~~Dynmap を表示する >> https://mc.pistachiostudio.net/dynmap/~~
-
-~~※ブラウザ右にカーソルを持っていくとメニューが出ます。~~  
+※ブラウザ右にカーソルを持っていくとメニューが出ます。  
 <a href="https://user-images.githubusercontent.com/4445606/129510965-c43ce3eb-3f29-418e-a50e-3a86a90d4bc3.png"><img src="https://user-images.githubusercontent.com/4445606/129510965-c43ce3eb-3f29-418e-a50e-3a86a90d4bc3.png" width="300px"></a>
 
 
-#### ~~dynmap よく使うコマンド集~~
+#### dynmap よく使うコマンド集
 
-- ~~`/dynmap hide` >> 自分をマップ上から非表示にする~~
-- ~~`/dynmap show` >> 自分をマップ上に表示する~~
+- `/dynmap hide` >> 自分をマップ上から非表示にする
+- `/dynmap show` >> 自分をマップ上に表示する
 
 
 ### LWC Extended
