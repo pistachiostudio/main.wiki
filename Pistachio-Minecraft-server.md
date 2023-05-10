@@ -13,7 +13,7 @@ Java & BE(統合版)どちらでも入れます。
 ## Server login info
 ```
 Version: 1.19.4
-サーバーアドレス: https://genkai.dev
+サーバーアドレス: genkai.dev
 Port: 19132
 ```
 ※PortはBE(統合版)のみで必要です。
