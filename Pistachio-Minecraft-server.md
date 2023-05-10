@@ -33,7 +33,7 @@ Switchはデフォルトでは特集サーバーやRealmsサーバーにしか�
 
 ## Develop & maintenance
 
-- [takumi](https://blog.tsurutatakumi.info/categories/%E6%97%A5%E5%A0%B1/)
+- [takumi](https://tsurutatakumi.info/)
 
 ## Server Supporter
 
