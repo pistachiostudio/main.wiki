@@ -70,7 +70,7 @@ https://github.com/pistachiostudio/genkai-mc-server#todo
 Dynmap は Minecraft のマップをweb上に表示するためのプラグインです。   
 以下のリンクから Pistachio Minecraft server のマップをブラウザで確認したりチャットを打つこともできます。
 
-[https://mc.pistachiostudio.net/](https://mc.pistachiostudio.net/)
+[https://genkai.dev/](https://genkai.dev/)
 
 ※ブラウザ右にカーソルを持っていくとメニューが出ます。  
 <a href="https://user-images.githubusercontent.com/4445606/129510965-c43ce3eb-3f29-418e-a50e-3a86a90d4bc3.png"><img src="https://user-images.githubusercontent.com/4445606/129510965-c43ce3eb-3f29-418e-a50e-3a86a90d4bc3.png" width="300px"></a>
