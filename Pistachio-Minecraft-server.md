@@ -12,8 +12,8 @@ Java & BE(統合版)どちらでも入れます。
 
 ## Server login info
 ```
-Version: 1.19.2
-サーバーアドレス: 126.79.97.213
+Version: 1.19.4
+サーバーアドレス: https://genkai.dev
 Port: 19132
 ```
 ※PortはBE(統合版)のみで必要です。
@@ -26,6 +26,7 @@ Switchはデフォルトでは特集サーバーやRealmsサーバーにしか�
 
 ## Server News!
 
+- 2023/05/10 オンプレサーバーPC故障。再びワイプしてクラウドへ移行。
 - 2022/07/04 BE版のスキン反映
 - 2022/06/24 サーバーオンプレ化とアドレス変更
 - 2022/05/04 マップをリセット、シーズン2スタート
@@ -34,14 +35,22 @@ Switchはデフォルトでは特集サーバーやRealmsサーバーにしか�
 
 - [takumi](https://blog.tsurutatakumi.info/categories/%E6%97%A5%E5%A0%B1/)
 
+## Server Supporter
+
+- 茂林
+- ふかころ
+- 芋屋
+- おせち
+- 朝勃ち太郎
+- takumi
+- あつねこ
+- 小泉
+- 親方
+- 助六弁当
+
 ## TODO
 
 https://github.com/pistachiostudio/genkai-mc-server#todo
-
-## Special thanks
-
-- [fukakoro](https://mobile.twitter.com/fukakoro) (PC一式)
-- 茂林 (メモリ)
 
 ***
 
