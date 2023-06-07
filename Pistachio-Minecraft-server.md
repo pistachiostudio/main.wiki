@@ -4,6 +4,14 @@
 どなたでもご自由に入って遊んでいただければとおもいます。  
 Java & BE(統合版)どちらでも入れます。
 
+## 禁止事項 (Prohibited)
+
+チートツール、プラグイン (シェーディングなどのアピアランス系を除く) は使用しないで下さい。
+建築物の破壊などの荒らし行為も禁止です。
+
+1. Please refrain from using cheat tools and plugins, with the exception of appearance-related plugins such as shaders.
+1. Any form of griefing, including the destruction of structures, is strictly prohibited.
+
 ## 💡ドキュメントの場所変更について
 
 サーバーについての基本情報などは今後は[こちら](https://github.com/pistachiostudio/genkai-mc-server)のリポジトリにて更新することにしました。
