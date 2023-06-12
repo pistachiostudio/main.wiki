@@ -20,7 +20,7 @@ Java & BE(統合版)どちらでも入れます。
 
 ## Server login info
 ```
-Version: 1.20.0
+Version: 1.20
 サーバーアドレス: genkai.dev
 Port: 19132
 ```
