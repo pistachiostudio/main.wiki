@@ -12,11 +12,7 @@ Java & BE(統合版)どちらでも入れます。
 1. Please refrain from using cheat tools and plugins, with the exception of appearance-related plugins such as shaders.
 1. Any form of griefing, including the destruction of structures, is strictly prohibited.
 
-## 💡ドキュメントの場所変更について
-
-サーバーについての基本情報などは今後は[こちら](https://github.com/pistachiostudio/genkai-mc-server)のリポジトリにて更新することにしました。
-
-要望などがあれば [Discord](https://discord.gg/pistachiogaming) or [GitHub Issue](https://github.com/pistachiostudio/genkai-mc-server/issues) に投稿してください！
+要望や意見などがあれば [Discord](https://discord.gg/pistachiogaming) or [GitHub Issue](https://github.com/pistachiostudio/genkai-mc-server/issues) に投稿してください！
 
 ## Server login info
 ```
