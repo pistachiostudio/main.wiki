@@ -146,7 +146,7 @@ region は rg という省略が使える
 `//rg info {YOUR_REGION_NAME}`  
 初期設定ではオーナーとメンバー以外のプレイヤーは  
 入場できるものの一切の操作が禁止されている  
-4. オーナーは下記コマンドでオーナー、メンバーの追加・削除が可能
+4. オーナーは下記コマンドでオーナー、メンバーの追加・削除が可能  
 `//rg addmember {USERNAME}`  
 `//rg addowner {USERNAME}`  
 `//rg removemember {USERNAME}`  
