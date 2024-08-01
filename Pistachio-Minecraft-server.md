@@ -130,9 +130,7 @@ Dynmap は Minecraft のマップをweb上に表示するためのプラグイ�
 `//wand`で範囲設定モードに入り木の斧を手にする  
 保護範囲は立方体の形で設定可能  
 保護範囲の対角の座標をそれぞれ右クリックと左クリック  
-
-
-
+<img src="https://github.com/user-attachments/assets/c31e38df-aeb8-484f-a9de-c1b083791f65" width="300px"></a>  
 ブロックが無い場合は下記コマンドで指定可能  
 `//pos1 xxx,yyy,zzz` >> 始点の設定をする  
 `//pos2 xxx,yyy,zzz` >> 終点の設定をする  
@@ -146,6 +144,7 @@ region は rg という省略が使える
 `//rg info {YOUR_REGION_NAME}`  
 初期設定ではオーナーとメンバー以外のプレイヤーは  
 入場できるものの一切の操作が禁止されている  
+<img src="https://github.com/user-attachments/assets/cf41a709-b22f-4ea5-8da3-ed436dcae695" width="300px"></a>  
 4. オーナーは下記コマンドでオーナー、メンバーの追加・削除が可能  
 `//rg addmember {USERNAME}`  
 `//rg addowner {USERNAME}`  
@@ -154,8 +153,8 @@ region は rg という省略が使える
 
 5. オーナーのみ下記コマンドでオーナーとメンバー以外に一部アクションを許可出来る  
 `//rg flags {YOUR_REGION_NAME}`  
-ひとまず1ページ目のみ設定権限を付与
-
+ひとまず1ページ目のみ設定権限を付与  
+<img src="https://github.com/user-attachments/assets/9754bb02-1cee-478e-8fda-f025f5a6f995" width="300px"></a>  
 6. 範囲設定モードの終了  
 `/tool none`
 
