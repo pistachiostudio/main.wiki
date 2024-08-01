@@ -136,23 +136,23 @@ Dynmap は Minecraft のマップをweb上に表示するためのプラグイ�
 `//pos2 xxx,yyy,zzz` >> 終点の設定をする  
   
 2. 設定した範囲にリージョンを定義  
-`//region define {YOUR_REGION_NAME} {OWNERS (スペース区切りで複数選択可}`  
+`/region define {YOUR_REGION_NAME} {OWNERS (スペース区切りで複数選択可}`  
 region は rg という省略が使える  
-`//rg define ...  `
+`/rg define ...  `
   
 3. リージョン情報の確認  
-`//rg info {YOUR_REGION_NAME}`  
+`/rg info {YOUR_REGION_NAME}`  
 初期設定ではオーナーとメンバー以外のプレイヤーは  
 入場できるものの一切の操作が禁止されている  
 <img src="https://github.com/user-attachments/assets/cf41a709-b22f-4ea5-8da3-ed436dcae695" width="300px"></a>  
 4. オーナーは下記コマンドでオーナー、メンバーの追加・削除が可能  
-`//rg addmember {USERNAME}`  
-`//rg addowner {USERNAME}`  
-`//rg removemember {USERNAME}`  
-`//rg removeowner {USERNAME}`  
+`/rg addmember {USERNAME}`  
+`/rg addowner {USERNAME}`  
+`/rg removemember {USERNAME}`  
+`/rg removeowner {USERNAME}`  
 
 5. オーナーのみ下記コマンドでオーナーとメンバー以外に一部アクションを許可出来る  
-`//rg flags {YOUR_REGION_NAME}`  
+`/rg flags {YOUR_REGION_NAME}`  
 ひとまず1ページ目のみ設定権限を付与  
 <img src="https://github.com/user-attachments/assets/9754bb02-1cee-478e-8fda-f025f5a6f995" width="300px"></a>  
 6. 範囲設定モードの終了  
