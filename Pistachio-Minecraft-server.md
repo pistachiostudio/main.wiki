@@ -70,7 +70,7 @@ https://github.com/pistachiostudio/genkai-mc-server#todo
 - LWC Extended >> https://www.spigotmc.org/resources/lwc-extended.69551/
 - Dynmap >> https://github.com/webbukkit/dynmap
 - Hidden Armor >> https://www.spigotmc.org/resources/hidden-armor.100374/
-
+- WorldEdit & WorldGuard
 
 ### Dynmap
 
@@ -122,6 +122,46 @@ Dynmap は Minecraft のマップをweb上に表示するためのプラグイ�
 
 自分のアーマーを透明化(見えないように)できる。スキンを自慢しよう！  
 コマンド`/togglearmor`でオン・オフ切り替え
+
+### WorldEdit & WorldGuard 
+リージョンに設定した範囲を保護するプラグインです。
+
+1. 保護範囲の設定
+`//wand`で範囲設定モードに入り木の斧を手にする  
+保護範囲は立方体の形で設定可能  
+保護範囲の対角の座標をそれぞれ右クリックと左クリック  
+
+
+
+ブロックが無い場合は下記コマンドで指定可能  
+`//pos1 xxx,yyy,zzz` >> 始点の設定をする  
+`//pos2 xxx,yyy,zzz` >> 終点の設定をする  
+  
+2. 設定した範囲にリージョンを定義  
+`//region define {YOUR_REGION_NAME} {OWNERS (スペース区切りで複数選択可}`  
+region は rg という省略が使える  
+`//rg define ...  `
+  
+3. リージョン情報の確認  
+`//rg info {YOUR_REGION_NAME}`  
+初期設定ではオーナーとメンバー以外のプレイヤーは  
+入場できるものの一切の操作が禁止されている  
+4. オーナーは下記コマンドでオーナー、メンバーの追加・削除が可能
+`//rg addmember {USERNAME}`  
+`//rg addowner {USERNAME}`  
+`//rg removemember {USERNAME}`  
+`//rg removeowner {USERNAME}`  
+
+5. オーナーのみ下記コマンドでオーナーとメンバー以外に一部アクションを許可出来る  
+`//rg flags {YOUR_REGION_NAME}`  
+ひとまず1ページ目のみ設定権限を付与
+
+6. 範囲設定モードの終了  
+`/tool none`
+
+7. 自身がオーナーのリージョンを確認  
+`/rg list`
+
 
 ***
 
